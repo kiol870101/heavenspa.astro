@@ -13,17 +13,13 @@
 
 ## 安裝
 
-專案依賴 Node.js 22.x 版本和 Yarn 1.22.22 版本，使用以下指令安裝 Yarn：
-
-```bash
-npm install -g yarn
-```
+專案依賴 Node.js 22.x 版本，套件管理用 npm（Node.js 內建，不用另外裝）。
 
 安裝依賴：
 
 ```bash
-yarn
-yarn dev
+npm install
+npm run dev
 ```
 
 複製 `.env.example` 為 `.env` 並設定環境變數：
@@ -43,25 +39,25 @@ openssl rand -hex 64
 模擬 Staging 環境指令：
 
 ```bash
-yarn dev --mode staging
+npm run dev -- --mode staging
 ```
 
 模擬 Production 環境指令：
 
 ```bash
-yarn dev --mode production
+npm run dev -- --mode production
 ```
 
 ## 程式碼檢查（Linting）
 
 ```bash
-yarn lint
+npm run lint
 ```
 
 自動修正程式碼檢查問題：
 
 ```bash
-yarn lint --fix
+npm run lint -- --fix
 ```
 
 ## 部署
@@ -69,11 +65,11 @@ yarn lint --fix
 Staging 環境編譯指令：
 
 ```bash
-yarn build --mode staging
+npm run build -- --mode staging
 ```
 
 Production 環境編譯指令：
 
 ```bash
-yarn build --mode production
+npm run build -- --mode production
 ```

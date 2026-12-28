@@ -5,27 +5,27 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Development Commands
 
 ### Setup and Installation
-- **Install dependencies**: `yarn` (requires Node.js 22.x and Yarn 1.22.22)
+- **Install dependencies**: `npm install` (requires Node.js 22.x)
 - **Environment setup**: Copy `.env.example` to `.env` and set `SECRET_KEY_BASE` using `openssl rand -hex 64`
 
 ### Development Server
-- **Development**: `yarn dev` or `npm run dev`
-- **Staging mode**: `yarn dev --mode staging`
-- **Production mode**: `yarn dev --mode production`
+- **Development**: `npm run dev`
+- **Staging mode**: `npm run dev -- --mode staging`
+- **Production mode**: `npm run dev -- --mode production`
 
 ### Build and Preview
-- **Build**: `yarn build` or `npm run build` (includes Astro type checking)
-- **Staging build**: `yarn build --mode staging`
-- **Production build**: `yarn build --mode production`
-- **Preview**: `yarn preview` or `npm run preview`
+- **Build**: `npm run build` (includes Astro type checking)
+- **Staging build**: `npm run build -- --mode staging`
+- **Production build**: `npm run build -- --mode production`
+- **Preview**: `npm run preview`
 
 ### Code Quality
-- **Lint**: `yarn lint` or `npm run lint`
-- **Lint with auto-fix**: `yarn lint --fix`
+- **Lint**: `npm run lint`
+- **Lint with auto-fix**: `npm run lint -- --fix`
 
 ### Storybook
-- **Development**: `yarn storybook` or `npm run storybook` (runs on port 6006)
-- **Build**: `yarn build-storybook` or `npm run build-storybook`
+- **Development**: `npm run storybook` (runs on port 6006)
+- **Build**: `npm run build-storybook`
 
 ## Architecture Overview
 
